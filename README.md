@@ -1,3 +1,5 @@
+# 网盘文件下载地址获取工具 · LinkSwift — Cloud Drive Download Link Extractor
+
 > [!IMPORTANT]
 > 如果您是从 GreasyFork 找到这的，建议前往下方的 [安装](#安装) 选择一个合适的源覆盖安装，避免因脚本失效或 GF 黑产刷子导致无法及时更新。
 
